@@ -3,7 +3,7 @@ This page is more of a personal notebook, however can provide a useful set of te
 # Estimation
 
 ## IMU 
-- use of Extended Kalman Filter
+- use of [Extended Kalman Filter](https://en.wikipedia.org/wiki/Extended_Kalman_filter)
 - possibly create an asynchronous Kalman Filter so measurements do not require identical sampling times and coordination is easier
 - possible features and states:
 
@@ -29,7 +29,7 @@ This page is more of a personal notebook, however can provide a useful set of te
 - possibly need to incorporate anti-distortion of image 
 
 ## Positional Estimation
-- some kind of sensor fusion (another kalman filter?)
+- some kind of sensor fusion (another Kalman filter?)
 - could possibly just use different methods directly in the PID loops for direct measurement rather than differentiating or integrating
 
 # Hardware
