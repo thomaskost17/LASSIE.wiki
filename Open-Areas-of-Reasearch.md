@@ -55,6 +55,7 @@ This page is more of a personal notebook, however can provide a useful set of te
 - collision avoidance
 - A*?
 - particle filtering?
+- SLAM
 
 
 
