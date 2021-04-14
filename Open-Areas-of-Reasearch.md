@@ -27,10 +27,15 @@ This page is more of a personal notebook, however can provide a useful set of te
     - see Wikipedia for more lol
 - phase correlation seems easiest, need to find best method of peak determination as to not give false readings
 - possibly need to incorporate anti-distortion of image 
+   - MATLAB intrinsic parameter characterization of camera
+   - get focus length and all that
+*note: can use this too to do object detection for dynamic environments*
 
 ## Positional Estimation
 - some kind of sensor fusion (another Kalman filter?)
+   - EKF combining positional and velocity estimates from IMU and PAL
 - could possibly just use different methods directly in the PID loops for direct measurement rather than differentiating or integrating
+
 
 # Hardware
 - could add Time of flight sensors to have object avoidance
