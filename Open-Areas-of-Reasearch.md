@@ -61,7 +61,7 @@ This page is more of a personal notebook, however can provide a useful set of te
 - A*?
 - particle filtering?
 - SLAM
-- might be able to use python and get away with using numba
+- might be able to use python and get away with using [numba](http://numba.pydata.org/)
 
 
 
