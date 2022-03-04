@@ -57,6 +57,7 @@ This page is more of a personal notebook, however can provide a useful set of te
 
 # Path Determination
 - need some image processing to determine a target
+     - could potentially train a Neural net to determine a target, fun applicaiton
 - collision avoidance
 - A*?
 - particle filtering?
